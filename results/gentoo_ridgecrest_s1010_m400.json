@@ -1,0 +1,58 @@
+{
+  "method": "Gentoo SLFM-IVM v0.1.3",
+  "event": "ridgecrest",
+  "seed": 1010,
+  "active_budget": 400,
+  "active_selected": 400,
+  "n_training_stations": 15,
+  "n_sar_a": 14022,
+  "n_sar_d": 14173,
+  "initial_var": [
+    0.002357409351567875,
+    0.004521360727019647,
+    5.9063549846568904e-05
+  ],
+  "initial_ell": [
+    62.41373389767104,
+    62.41373367251366,
+    62.41373394985738
+  ],
+  "hp_var": [
+    0.007695107635794325,
+    0.005656923513946392,
+    4.286908436040076e-05
+  ],
+  "hp_ell": [
+    12.394215866771722,
+    18.790432403840775,
+    33.288559368556335
+  ],
+  "jitter_m2": 1e-06,
+  "ell_bounds_km": [
+    1.0,
+    100.0
+  ],
+  "maxiter": 100,
+  "sigma_source": [
+    "training-residual-MAD-floor3mm",
+    "training-residual-MAD-floor3mm"
+  ],
+  "fallback_sigma_m": [
+    0.00694005486048979,
+    0.005115579543479366
+  ],
+  "optimize_success": true,
+  "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "optimize_iterations": 27,
+  "wall_seconds": 6.70738262499799,
+  "cpu_seconds": 6.007929999999998,
+  "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+  "implementation_notes": [
+    "Preserved upstream source",
+    "Separate track tags for balanced active-set selection",
+    "Zero early-stop thresholds impose stated active budget",
+    "Restore optimizer returned hyperparameters",
+    "Full posterior cross-component covariance computed and diagonal checked against upstream"
+  ],
+  "stations_sha256": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2"
+}

@@ -1,0 +1,33 @@
+{
+  "event": "2016 Meinong earthquake",
+  "dataset": "meinong_radius1",
+  "raw_directory": "../meinong/raw",
+  "n_stations": 75,
+  "n_eligible": 50,
+  "n_sar_ascending": 8790,
+  "n_sar_descending": 10419,
+  "max_distance_km": 1.0,
+  "eligible_by_nearest_distance_km": {
+    "1": 50,
+    "2": 52,
+    "5": 55,
+    "10": 63
+  },
+  "sampling": "up to 3 nearest SAR samples within radius; inverse-square distance weighting; no GNSS values used",
+  "los_sigma": "weighted RMS source point sigma; does not assume neighboring observations independent",
+  "coordinates": "Native X/Y kilometers. Geographic coordinates inverted WGS84 transverse Mercator centered120.59E,22.94N,scale1,matching official demo GMT -Jt120.59/22.94/1:1 -C -Fe.",
+  "station_id": "stable source-row IDs; original station names absent from source csv",
+  "observation_units": "meters; look vectors dimensionless",
+  "source": "Gentoo v0.1.3 https://zenodo.org/records/18850261 https://github.com/edszyman/Gentoo/tree/v0.1.3/demos/Meinong/data",
+  "source_article": "10.1093/gji/ggag109",
+  "original_sar_article": "10.1785/0120250050",
+  "gnss_origin": "Huang et al.2016,75three-component coseismic offsets; DOI10.1002/2016GL069351",
+  "temporal_support": "Ascending12-day interferogram includes9days of postseismic deformation; descending24-day interferogram includes23days. GNSS represents coseismic offsets.",
+  "license": "MIT from source repository; copy in raw/LICENSE.Gentoo",
+  "raw_sha256": {
+    "ascending_data.csv": "eb529e406c1128d1a9c4cd94bede67e1babab7e12b164414c2f74ad98892f3e4",
+    "gnss_data.csv": "6e1e2307814fbf114f8a74d4da4903f8d248f304665c579186e6d529561de30d",
+    "descending_data.csv": "8a81e205770518d1badf7ca8ba2822a720186dddc6e3c15a037e7e20aa462b44"
+  },
+  "archive_version_note": "Zenodo record18850261 metadata version is0.1.1; its archived filename and linked GitHub release arev0.1.3. All files in the GitHubtag and Zenodo archives are byte-identical after removing archive root path. Zenodo archive root edszyman-Gentoo-63875bf; MD5 3bc50dc785a5f8babed26ec160c17bfe; SHA256 dfcd423ccdc0218a84a2df79755f314d2f237a2ca105654c731657082e4c9dfe."
+}

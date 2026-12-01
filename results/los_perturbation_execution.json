@@ -1,0 +1,21 @@
+{
+  "arguments": {
+    "datasets": [
+      "meinong",
+      "ridgecrest"
+    ],
+    "start_seed": 1000,
+    "count": 6,
+    "amplitudes_mm": [
+      0.0,
+      10.0,
+      30.0
+    ],
+    "active_size": 400,
+    "maxiter": 100,
+    "workers": 2
+  },
+  "wall_seconds": 110.58553424999991,
+  "paired_jobs": 12,
+  "gentoo_fits": 36
+}

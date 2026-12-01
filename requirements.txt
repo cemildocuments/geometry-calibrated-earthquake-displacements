@@ -1,0 +1,8 @@
+numpy==1.26.3
+scipy==1.11.4
+pandas==2.2.1
+scikit-learn==1.4.0
+threadpoolctl==3.2.0
+pyproj==3.6.1
+matplotlib==3.8.2
+okada-wrapper==24.6.15

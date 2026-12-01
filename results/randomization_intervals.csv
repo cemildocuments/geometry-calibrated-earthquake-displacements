@@ -1,0 +1,67 @@
+experiment,dataset,left,right,metric,unit,n_pairs,n_excluded,mean_difference,mc_standard_error,lower95,upper95,direction
+primary_random,meinong,Aligned-ellipsoid,Formal-Gaussian,joint_coverage,percentage points,200,0,6.0,0.7117306939293707,4.596498000362814,7.403501999637186,
+primary_random,meinong,Aligned-ellipsoid,Isotropic-ball,width_east_mm,mm,200,0,9.83090520501331,1.388375853591776,7.093088354645168,12.568722055381453,
+primary_random,meinong,Aligned-ellipsoid,Isotropic-ball,width_up_mm,mm,200,0,29.91016608822525,1.5846134996350285,26.785377127514018,33.03495504893648,
+primary_random,meinong,Aligned-ellipsoid,Isotropic-ball,width_north_mm,mm,200,0,-36.75921145597005,0.6484130726759207,-38.037853858010195,-35.48056905392991,
+primary_random,meinong,Aligned-ellipsoid,Cartesian-max,joint_coverage,percentage points,200,0,0.5416666666666665,0.3692798422583891,-0.18653713493414814,1.2698704682674813,
+primary_random,meinong,Aligned-ellipsoid,North-constrained-GP,vector_MSE,mm^2,200,0,1.728418803428654,1.7686185970735104,-1.7592202133516388,5.216057820208947,
+primary_random,ridgecrest,Aligned-ellipsoid,Formal-Gaussian,joint_coverage,percentage points,200,0,12.722222222222223,0.9131172504647724,10.921594684501201,14.522849759943245,
+primary_random,ridgecrest,Aligned-ellipsoid,Isotropic-ball,width_east_mm,mm,200,0,-223.39677873217457,11.030119124484015,-245.14769432355124,-201.6458631407979,
+primary_random,ridgecrest,Aligned-ellipsoid,Isotropic-ball,width_up_mm,mm,200,0,-243.9667219276698,10.486527998425192,-264.64569944061884,-223.28774441472072,
+primary_random,ridgecrest,Aligned-ellipsoid,Isotropic-ball,width_north_mm,mm,200,0,66.49317695482247,10.868061863071983,45.061831240630404,87.92452266901455,
+primary_random,ridgecrest,Aligned-ellipsoid,Cartesian-max,joint_coverage,percentage points,200,0,0.49999999999999983,0.2762099809839177,-0.0446740795882376,1.0446740795882372,
+primary_random,ridgecrest,Aligned-ellipsoid,North-constrained-GP,vector_MSE,mm^2,200,0,-268.6313961842147,20.126178667007995,-308.31934591735364,-228.94344645107572,
+gentoo_budget,meinong,Gentoo-formal_1200,Gentoo-formal_400,joint_coverage,percentage points,20,0,-19.166666666666668,2.425799440179795,-24.24392324613308,-14.089410087200259,
+gentoo_budget,meinong,Gentoo-formal_1200,Gentoo-formal_400,width_up_mm,mm,20,0,-15.58100724770082,0.9494511129535508,-17.568231265597298,-13.593783229804341,
+gentoo_budget,meinong,Gentoo-formal_1200,Gentoo-formal_400,vector_MSE,mm^2,20,0,-59.9122249639032,32.64143436647487,-128.23153226332363,8.407082335517245,
+gentoo_budget,meinong,Gentoo-calibrated-ellipse_1200,Gentoo-calibrated-ellipse_400,joint_coverage,percentage points,20,0,2.916666666666666,2.65423362580442,-2.6387081581612453,8.472041491494577,
+gentoo_budget,meinong,Gentoo-calibrated-ellipse_1200,Gentoo-calibrated-ellipse_400,width_up_mm,mm,20,0,-7.451965236154519,4.333087740550319,-16.521222106987885,1.6172916346788488,
+gentoo_budget,meinong,Gentoo-calibrated-ellipse_1200,Gentoo-calibrated-ellipse_400,vector_MSE,mm^2,20,0,-59.9122249639032,32.64143436647487,-128.23153226332363,8.407082335517245,
+gentoo_budget,meinong,Gentoo-calibrated-box_1200,Gentoo-calibrated-box_400,joint_coverage,percentage points,20,0,1.250000000000001,2.3628304713324884,-3.6954610129877112,6.195461012987713,
+gentoo_budget,meinong,Gentoo-calibrated-box_1200,Gentoo-calibrated-box_400,width_up_mm,mm,20,0,-6.156836612107751,2.5671045478041874,-11.529848180842762,-0.7838250433727403,
+gentoo_budget,meinong,Gentoo-calibrated-box_1200,Gentoo-calibrated-box_400,vector_MSE,mm^2,20,0,-59.9122249639032,32.64143436647487,-128.23153226332363,8.407082335517245,
+gentoo_budget,ridgecrest,Gentoo-formal_1200,Gentoo-formal_400,joint_coverage,percentage points,20,0,-2.2222222222222228,2.4975621642178503,-7.449679909310143,3.0052354648656983,
+gentoo_budget,ridgecrest,Gentoo-formal_1200,Gentoo-formal_400,width_up_mm,mm,20,0,11.692328840782002,7.935182726556597,-4.916199482025901,28.300857163589903,
+gentoo_budget,ridgecrest,Gentoo-formal_1200,Gentoo-formal_400,vector_MSE,mm^2,20,0,-11015.052664075538,8319.564247402088,-28428.100756083084,6397.995427932008,
+gentoo_budget,ridgecrest,Gentoo-calibrated-ellipse_1200,Gentoo-calibrated-ellipse_400,joint_coverage,percentage points,20,0,0.5555555555555564,0.9789864937300121,-1.4934867247621635,2.604597835873276,
+gentoo_budget,ridgecrest,Gentoo-calibrated-ellipse_1200,Gentoo-calibrated-ellipse_400,width_up_mm,mm,20,0,34.96234383418341,41.30029748836967,-51.480172263191484,121.40485993155829,
+gentoo_budget,ridgecrest,Gentoo-calibrated-ellipse_1200,Gentoo-calibrated-ellipse_400,vector_MSE,mm^2,20,0,-11015.052664075538,8319.564247402088,-28428.100756083084,6397.995427932008,
+gentoo_budget,ridgecrest,Gentoo-calibrated-box_1200,Gentoo-calibrated-box_400,joint_coverage,percentage points,20,0,1.1111111111111116,1.5918897764697308,-2.220752483006628,4.442974705228851,
+gentoo_budget,ridgecrest,Gentoo-calibrated-box_1200,Gentoo-calibrated-box_400,width_up_mm,mm,20,0,21.417491515930816,32.868261634355,-47.37657071135844,90.21155374322008,
+gentoo_budget,ridgecrest,Gentoo-calibrated-box_1200,Gentoo-calibrated-box_400,vector_MSE,mm^2,20,0,-11015.052664075538,8319.564247402088,-28428.100756083084,6397.995427932008,
+directional_random,meinong,OAC-hull,Cartesian-max,width_mm,mm,200,0,17.07599579788039,1.6695420265288659,13.783731472767395,20.368260122993384,ascending_LOS
+directional_random,meinong,OAC-hull,Cartesian-max,projection_coverage,percentage points,200,0,0.12500000000000008,0.09298203509175623,-0.0583565325968155,0.30835653259681567,ascending_LOS
+directional_random,meinong,Aligned-ellipsoid,Cartesian-max,width_mm,mm,200,0,-11.467048904774423,1.255044509286878,-13.941942138186953,-8.992155671361893,ascending_LOS
+directional_random,meinong,Aligned-ellipsoid,Cartesian-max,projection_coverage,percentage points,200,0,-0.7083333333333336,0.1939327837760176,-1.0907603554449543,-0.32590631122171276,ascending_LOS
+directional_random,meinong,OAC-product,Cartesian-max,width_mm,mm,200,0,-19.44825993357352,1.2358493666351416,-21.885301179816157,-17.011218687330885,ascending_LOS
+directional_random,meinong,OAC-product,Cartesian-max,projection_coverage,percentage points,200,0,-1.291666666666667,0.24426346975700874,-1.7733436143750645,-0.8099897189582694,ascending_LOS
+directional_random,meinong,OAC-hull,Cartesian-max,width_mm,mm,200,0,8.03417056600898,1.8930833763802197,4.3010924131462644,11.767248718871695,descending_LOS
+directional_random,meinong,OAC-hull,Cartesian-max,projection_coverage,percentage points,200,0,0.1250000000000001,0.12500000000000003,-0.12149456803117431,0.37149456803117453,descending_LOS
+directional_random,meinong,Aligned-ellipsoid,Cartesian-max,width_mm,mm,200,0,-19.2502013700218,1.286156933234037,-21.78644695144439,-16.713955788599208,descending_LOS
+directional_random,meinong,Aligned-ellipsoid,Cartesian-max,projection_coverage,percentage points,200,0,-0.8333333333333335,0.2129922944058546,-1.2533448821616522,-0.4133217845050147,descending_LOS
+directional_random,meinong,OAC-product,Cartesian-max,width_mm,mm,200,0,-27.164444181816066,1.0511492648079073,-29.23726485353696,-25.09162351009517,descending_LOS
+directional_random,meinong,OAC-product,Cartesian-max,projection_coverage,percentage points,200,0,-1.7083333333333337,0.3029349962428112,-2.305707981656511,-1.1109586850101563,descending_LOS
+directional_random,meinong,OAC-hull,Cartesian-max,width_mm,mm,200,0,1.1659305423766062,0.5922540431479273,-0.0019686938671126253,2.3338297786203253,local_null
+directional_random,meinong,OAC-hull,Cartesian-max,projection_coverage,percentage points,200,0,0.08333333333333343,0.10214751597343011,-0.11809712926929167,0.2847637959359585,local_null
+directional_random,meinong,Aligned-ellipsoid,Cartesian-max,width_mm,mm,200,0,-9.163292208035973,0.41383970440609613,-9.979366121409809,-8.347218294662136,local_null
+directional_random,meinong,Aligned-ellipsoid,Cartesian-max,projection_coverage,percentage points,200,0,-0.5833333333333333,0.1915109337460317,-0.9609845724291328,-0.20568209423753375,local_null
+directional_random,meinong,OAC-product,Cartesian-max,width_mm,mm,200,0,-12.110183335073112,0.3669742339538462,-12.833840577289306,-11.386526092856917,local_null
+directional_random,meinong,OAC-product,Cartesian-max,projection_coverage,percentage points,200,0,-1.25,0.2878883050048588,-1.8177032270671971,-0.6822967729328029,local_null
+directional_random,ridgecrest,OAC-hull,Cartesian-max,width_mm,mm,200,0,-76.93365838840917,3.224194194575611,-83.29162923033346,-70.57568754648489,ascending_LOS
+directional_random,ridgecrest,OAC-hull,Cartesian-max,projection_coverage,percentage points,200,0,-0.33333333333333337,0.17453064690435574,-0.6775001846684581,0.010833518001791331,ascending_LOS
+directional_random,ridgecrest,Aligned-ellipsoid,Cartesian-max,width_mm,mm,200,0,-99.71731754711735,2.9076742004748466,-105.45112471528884,-93.98351037894585,ascending_LOS
+directional_random,ridgecrest,Aligned-ellipsoid,Cartesian-max,projection_coverage,percentage points,200,0,-0.7222222222222224,0.2373089300017529,-1.1901851197480007,-0.25425932469644424,ascending_LOS
+directional_random,ridgecrest,OAC-product,Cartesian-max,width_mm,mm,200,0,-104.11384691328485,2.840456604226531,-109.71510390264577,-98.51258992392393,ascending_LOS
+directional_random,ridgecrest,OAC-product,Cartesian-max,projection_coverage,percentage points,200,0,-0.888888888888889,0.2654728535462211,-1.412389819759921,-0.36538795801785706,ascending_LOS
+directional_random,ridgecrest,OAC-hull,Cartesian-max,width_mm,mm,200,0,-89.15315909513325,3.0546391281408893,-95.17677471419094,-83.12954347607555,descending_LOS
+directional_random,ridgecrest,OAC-hull,Cartesian-max,projection_coverage,percentage points,200,0,-0.11111111111111116,0.07836976593158855,-0.26565288391120045,0.04343066168897816,descending_LOS
+directional_random,ridgecrest,Aligned-ellipsoid,Cartesian-max,width_mm,mm,200,0,-109.44623412771962,3.1056106500755734,-115.57036337302677,-103.32210488241248,descending_LOS
+directional_random,ridgecrest,Aligned-ellipsoid,Cartesian-max,projection_coverage,percentage points,200,0,-0.2777777777777779,0.12297115851053624,-0.5202715585565595,-0.035283996998996286,descending_LOS
+directional_random,ridgecrest,OAC-product,Cartesian-max,width_mm,mm,200,0,-113.22925749117464,3.1116009959495314,-119.36519943823025,-107.09331554411902,descending_LOS
+directional_random,ridgecrest,OAC-product,Cartesian-max,projection_coverage,percentage points,200,0,-0.38888888888888906,0.14475335262986735,-0.6743362099093964,-0.10344156786838177,descending_LOS
+directional_random,ridgecrest,OAC-hull,Cartesian-max,width_mm,mm,200,0,91.42144205978067,6.171174834007791,79.25215346015183,103.59073065940952,local_null
+directional_random,ridgecrest,OAC-hull,Cartesian-max,projection_coverage,percentage points,200,0,1.0555555555555558,0.2309495097082769,0.6001331584951299,1.5109779526159817,local_null
+directional_random,ridgecrest,Aligned-ellipsoid,Cartesian-max,width_mm,mm,200,0,15.472853747560366,3.283862685760905,8.997219233957756,21.94848826116298,local_null
+directional_random,ridgecrest,Aligned-ellipsoid,Cartesian-max,projection_coverage,percentage points,200,0,0.22222222222222218,0.15673953186317705,-0.08686132337795635,0.5313057678224007,local_null
+directional_random,ridgecrest,OAC-product,Cartesian-max,width_mm,mm,200,0,-0.10833578246466459,3.2199070764712467,-6.457852613787077,6.241181048857747,local_null
+directional_random,ridgecrest,OAC-product,Cartesian-max,projection_coverage,percentage points,200,0,0.11111111111111105,0.15733212199895194,-0.19914099648536643,0.4213632187075885,local_null

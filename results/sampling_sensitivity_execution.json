@@ -1,0 +1,20 @@
+{
+  "arguments": {
+    "datasets": [
+      "ridgecrest_geometry_domain",
+      "meinong_radius1"
+    ],
+    "repeats": 200,
+    "workers": 4,
+    "modes": [
+      "random",
+      "spatial"
+    ],
+    "alpha": 0.1,
+    "tag": "sampling_sensitivity"
+  },
+  "wall_seconds": 6.40773191700282,
+  "fits": 800,
+  "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "numpy": "1.26.3"
+}

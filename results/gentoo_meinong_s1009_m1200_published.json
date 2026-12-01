@@ -1,0 +1,67 @@
+{
+  "method": "Gentoo SLFM-IVM v0.1.3",
+  "event": "meinong",
+  "seed": 1009,
+  "active_budget": 1200,
+  "active_selected": 1200,
+  "n_training_stations": 20,
+  "n_sar_a": 8790,
+  "n_sar_d": 10419,
+  "initial_var": [
+    0.00012601111830143528,
+    9.058738922034075e-05,
+    0.0005556808517349863
+  ],
+  "initial_ell": [
+    28.294569291017595,
+    28.29456929103411,
+    28.29456928217561
+  ],
+  "hp_var": [
+    0.00013901889938131807,
+    7.358261466751673e-05,
+    0.00026375994499905055
+  ],
+  "hp_ell": [
+    4.215946931130797,
+    5.492823194189358,
+    6.339822780868077
+  ],
+  "jitter_m2": 1e-06,
+  "ell_bounds_km": [
+    1.0,
+    35.0
+  ],
+  "maxiter": 200,
+  "sigma_source": [
+    "archived-point-standard-deviation",
+    "archived-point-standard-deviation"
+  ],
+  "fallback_sigma_m": [
+    0.014310984180219616,
+    0.006345431893099529
+  ],
+  "optimize_success": true,
+  "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "optimize_iterations": 19,
+  "wall_seconds": 41.08010304199706,
+  "cpu_seconds": 34.01000699999997,
+  "peak_rss_bytes": 2830778368,
+  "stopping": "published-demo",
+  "stopping_gain_tol": 0.0005,
+  "stopping_var_tol": 0.0012,
+  "stopping_min_insar": 800,
+  "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+  "implementation_notes": [
+    "Preserved upstream source",
+    "Original combined InSAR tags",
+    "Original published stopping tolerances",
+    "Restore optimizer returned hyperparameters",
+    "Full posterior cross-component covariance computed and diagonal checked against upstream"
+  ],
+  "stations_sha256": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+  "sar_sha256": {
+    "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+    "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+  }
+}

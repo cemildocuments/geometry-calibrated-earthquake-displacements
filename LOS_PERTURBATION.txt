@@ -1,0 +1,40 @@
+CONTROLLED LOS PERTURBATION EXPERIMENT
+
+Run from the experiment directory:
+python los_perturbation.py --datasets meinong ridgecrest --start-seed 1000 --count 6 --workers 2
+
+The experiment refits OAC, the Gentoo SLFM-IVM implementation with an active-set budget of 400, a GNSS-only reference GP, and a North-constrained GP on six fixed random splits per event (seeds 1000-1005). Each split assigns 40% of stations to training, 40% to calibration and the remainder to testing. Here only predictions at the held-out test stations are scored; the calibration labels do not enter the fit. Two worker processes run with one numerical-library thread each. Source station and SAR files are hashed before and after each job to verify immutability.
+
+Controlled field
+
+With native coordinates x,y in kilometers, define f(x,y)=exp[-(x^2+y^2)/(2*30^2)]. Add a*f(x,y) to ascending LOS and -0.6*a*f(x,y) to descending LOS, for nominal peak amplitudes a=0,0.010,0.030 meters. The fixed native origin and 30-km spatial scale use no deformation labels. All GNSS displacements, reported uncertainties, locations and look vectors remain unchanged.
+
+The added field is evaluated at every canonical SAR observation. Station perturbations are extracted from that same field using the primary up-to-three-neighbor inverse-squared-distance weighting and 2-km radius. Before perturbation, this extraction is verified to reproduce the canonical station LOS. Thus station-based and map-based estimators receive the same controlled field at their respective spatial supports. SAR files passed to the baseline are temporary copies; original files remain unchanged.
+
+The nominal amplitude is the continuous field's peak, not an equal offset at every station. At a=30 mm, the RMS added station LOS values are 18.619/11.138 mm for Meinong ascending/descending and 7.918/4.751 mm for Ridgecrest. The sign of the descending addition is negative.
+
+Models and fitting
+
+Each amplitude invokes a complete refit using only the same training GNSS stations. Gentoo uses active_size=400, maxiter=100, jitter=1e-6 m^2, length-scale bounds 1-35 km for Meinong and 1-100 km for Ridgecrest, with the existing fixed-budget wrapper. Its kernel hyperparameters and active observations are selected again. For Ridgecrest, the missing source LOS uncertainty scale is again derived from training-only residuals by the wrapper's MAD rule with a 3-mm floor. Consequently the measured response is that of the complete estimator, including hyperparameter and weighting adaptation, rather than a fixed-hyperparameter linear response.
+
+OAC refits its LOS datum/discrepancy model and its scalar null-direction GP using the same training stations. Its null GP inputs depend only on fixed GNSS and geometry. The reference control consists of three independent GNSS-only component GPs computed by the same OAC implementation. Its complete three-component prediction is invariant to the LOS injection.
+
+Metrics
+
+At each station, n is the unit null direction of the two-look matrix A and P=A^+A is the observable-space projector. For a perturbed center mu_a and its own unperturbed center mu_0, score the null response n^T(mu_a-mu_0) and observable response P(mu_a-mu_0). Report their test-set root-mean-square magnitudes in millimeters, along with ENU response magnitudes and null, geographic-North, observable and full-vector RMSE against the unchanged measured GNSS offsets. Null RMSE is the RMS of n^T(mu_a-GNSS). Direction sign conventions are kept fixed across amplitudes.
+
+results/los_perturbation_runs.csv contains one row per event, split, amplitude and estimator. results/los_perturbation_summary.csv reports arithmetic means of split metrics and separate pooled_* RMS columns, obtained by weighting squared split RMS values by their test counts before taking the square root. There are 72 Meinong and 54 Ridgecrest test evaluations at each amplitude and method, drawn from six repeated splits of the same 52 and 39 stations; these are not 72 or 54 independent stations.
+
+Each results/los_perturbation/<event>_s<seed>_a<amplitude>.npz includes train/calibration/test indices, all four fitted centers, the added station LOS field, null and observable projectors, the OAC null scale, Gentoo posterior covariance and selected observations, and JSON configuration/source hashes. Cached JSON metadata retains optimizer settings and convergence diagnostics. results/los_perturbation_execution.json records run arguments and timing.
+
+Observed mechanism and interpretation
+
+All 36 Gentoo fits converged. OAC's maximum pooled null response across the nonzero amplitudes is approximately 2.2e-15 mm; the reference-GP response is exactly zero. At 30 mm nominal peak amplitude, OAC's pooled observable response is 12.155 mm for Meinong and 10.212 mm for Ridgecrest. Thus OAC retains a response in the radar-observable subspace while separating the GNSS-controlled null component.
+
+Gentoo's pooled null response at 10/30 mm is 0.310/0.795 mm for Meinong and 68.357/43.894 mm for Ridgecrest. These results characterize the chosen smooth-kernel, 400-observation baseline under complete refitting. They should not be generalized to all jointly fused GPs or all Gentoo configurations. A joint prior intentionally transfers information between components and locations, and the resulting null response may help or harm prediction. In this experiment, Ridgecrest Gentoo null RMSE falls from 95.072 mm without injection to 69.137/76.397 mm after 10/30 mm injection, whereas OAC remains 60.440 mm. Thus the experiment establishes an invariance mechanism and a cross-coupling tradeoff; it does not establish that every radar disturbance increases the baseline error. The GNSS-only control also has zero response, but lacks OAC's data-driven radar-observable response.
+
+North-constrained control
+
+The fourth center fixes its geographic North component to the GNSS-only GP prediction and solves the 2x2 East/Up viewing system using the corrected LOS. Its North component is exactly invariant to LOS-only perturbations, whereas its geometry-null response obeys n^T delta_mu=-(G delta_y)_North/n_North. This identity was verified to a maximum absolute difference of 1.63e-18 m. At 30 mm nominal peak, the pooled null response is 0.262834 mm for Meinong and 0.276097 mm for Ridgecrest; North response is exactly zero. OAC instead has numerical-zero null response and North responses 0.260238/0.273165 mm. Both centers have identical observable responses 12.154581/10.211924 mm. Their protected quantities therefore differ; neither invariance alone establishes universal predictive superiority. The pooled null RMSE at 30 mm is 7.110207/61.923087 mm for the North-constrained control and 7.570688/60.440484 mm for OAC. Results now contain 144 rows and 36 prediction caches with four centers.
+
+Configuration distinction: this controlled perturbation experiment uses the balanced Gentoo 400 sensitivity (separate track tags, fixed active budget, maxiter=100). It is distinct from the primary Gentoo comparisons using original combined InSAR tags and published stopping settings at caps 400/1200 with maxiter=200. The cached perturbation predictions retain their original configuration; no configurations are pooled.

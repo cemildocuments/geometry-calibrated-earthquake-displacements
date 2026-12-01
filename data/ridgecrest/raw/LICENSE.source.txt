@@ -1,0 +1,3 @@
+The radar dataset by Kang Wang and Roland Burgmann (2019), DOI10.5281/zenodo.3475633, and the GNSS dataset by Yajun Zhang and Xiaohua Xu(2025), DOI10.5281/zenodo.17107180, are licensed Creative Commons Attribution4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+Retain attribution and indicate changes when redistributing.

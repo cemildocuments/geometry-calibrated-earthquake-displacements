@@ -1,0 +1,40 @@
+{
+  "verified_at_utc": "2026-12-01T07:23:45.840477+00:00",
+  "counts": {
+    "published_repeated": 80,
+    "balanced_repeated": 80,
+    "published_full_audits": 2
+  },
+  "validated_records": 162,
+  "all_optimizer_converged": true,
+  "all_declared_caps_reached": true,
+  "finite_predictions_and_positive_definite_observation_covariance": true,
+  "source_hashes_recorded_in_results_match_current_inputs": true,
+  "partitions_disjoint_and_complete": true,
+  "metadata_matches_between_json_and_npz": true,
+  "upstream_implementation_sha256_verified": {
+    "datasets.py": "4c4e35b7133c19d46a6a09244125d74a6b11a86dfb6af74831122a08e54b3dee",
+    "variography.py": "79759ed44517a23d9a5e8cbf10ba39bff9452a94739285583eca2eeb65981689",
+    "fusion_models.py": "03d1836be2e9b3e9e84552d043c7a89753e1e97ee1f56dc8922fa24a9ddf1722",
+    "kernels.py": "c5e23f014642b41dfeebfc8f27111e751d93a8744903d46be979fcd54e2f946e",
+    "utilities.py": "7a30fd57ed23bbb04ba5fe63aff4d2490be621be9d5bd4f77baffbdbad63b7af"
+  },
+  "input_sha256_at_verification": {
+    "meinong": {
+      "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+      "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+      "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+    },
+    "ridgecrest": {
+      "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+      "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+      "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+    }
+  },
+  "configuration_maxiter": {
+    "published_repeated": 200,
+    "published_full": 200,
+    "balanced_and_perturbation": 100
+  },
+  "absolute_paths_in_comparator_logs_or_manifests": 0
+}

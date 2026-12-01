@@ -1,0 +1,3381 @@
+{
+  "arguments": {
+    "datasets": [
+      "meinong",
+      "ridgecrest"
+    ],
+    "start_seed": 1000,
+    "count": 20,
+    "workers": 2,
+    "active_size": 400,
+    "maxiter": 200
+  },
+  "wall_seconds": 83.05556737500592,
+  "fits": 40,
+  "converged": 40,
+  "all_plane_label_isolation_checks": true,
+  "all_source_and_original_cache_hash_checks": true,
+  "metadata": [
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1001,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00015918474151398068,
+        6.93877621186162e-05,
+        0.0004178108777548329
+      ],
+      "initial_ell": [
+        24.92132101563905,
+        24.921321015722043,
+        24.92132100972792
+      ],
+      "hp_var": [
+        0.00021370193138664227,
+        4.683486405229893e-05,
+        0.0002578516147005701
+      ],
+      "hp_ell": [
+        10.824458793106114,
+        5.261563119223254,
+        5.399735667313407
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.016764831697228113,
+        0.009696355940058774
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 16,
+      "wall_seconds": 3.0490553330018884,
+      "cpu_seconds": 2.971524,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1309016064,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1001_m400_published.npz",
+      "original_cache_sha256": "9eadf1871ac476d05009d462b2b70b2edbedc679692bf2220dd1d31fa7770b2d",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        7.320193246791382e-05,
+        4.88481565235043e-05
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1000,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00017438776652055262,
+        7.099099422925624e-05,
+        0.0002222194200934167
+      ],
+      "initial_ell": [
+        24.465953911591694,
+        24.465953911667494,
+        24.46595391152592
+      ],
+      "hp_var": [
+        0.00020123752695018065,
+        6.123483449556995e-05,
+        0.0002393640615602704
+      ],
+      "hp_ell": [
+        7.387105128760305,
+        8.500838368898417,
+        8.698813621243238
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.011219641242842816,
+        0.011406582886877861
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 22,
+      "wall_seconds": 3.3013467919954564,
+      "cpu_seconds": 3.244596,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1329135616,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1000_m400_published.npz",
+      "original_cache_sha256": "ee10950c3b45671d0fa6c91bab73f9301e6b5cf43f4ad352c084124bba82ce60",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.0001960216129524156,
+        0.00014025653849596316
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1002,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.0001262291061509445,
+        7.062470744957629e-05,
+        0.0005704079023823331
+      ],
+      "initial_ell": [
+        21.43084085123343,
+        21.430840851278326,
+        21.43084084010983
+      ],
+      "hp_var": [
+        0.0004175779554950082,
+        6.806848361339518e-05,
+        0.00036710461196533907
+      ],
+      "hp_ell": [
+        12.059586787306316,
+        5.716939664855356,
+        5.706176525559928
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.01142465657887952,
+        0.01115589126977938
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 17,
+      "wall_seconds": 3.054286333004711,
+      "cpu_seconds": 3.0316289999999997,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1406353408,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1002_m400_published.npz",
+      "original_cache_sha256": "2691ede9c7d4992faf191260d33806521469b6ab31cd35c9002464476b98e128",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.00023775101299237066,
+        0.00011142462871203962
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1003,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00014818387568443452,
+        7.218001635306216e-05,
+        0.0006185736428430792
+      ],
+      "initial_ell": [
+        20.222531922709948,
+        20.222531922772493,
+        20.22253192191489
+      ],
+      "hp_var": [
+        0.0004097324250616351,
+        5.6544260415588635e-05,
+        0.0002788479428751298
+      ],
+      "hp_ell": [
+        15.23324701340655,
+        11.942038373213615,
+        6.934994071001567
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.013771452784815128,
+        0.01391942012181745
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 19,
+      "wall_seconds": 3.1304837500065332,
+      "cpu_seconds": 3.099551,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1450950656,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1003_m400_published.npz",
+      "original_cache_sha256": "3e2232c609f8fdd70989d79117504f81e8dea16a1a1e44bf28e07515d784ab00",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        6.933955742533839e-05,
+        0.0002690678227003948
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1004,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        8.988648029547617e-05,
+        9.502133692678166e-05,
+        0.00011366474796433218
+      ],
+      "initial_ell": [
+        28.294569291043345,
+        28.294569291034385,
+        28.2945692853253
+      ],
+      "hp_var": [
+        0.00025794961100663276,
+        7.81140186406521e-05,
+        0.00021871865072437005
+      ],
+      "hp_ell": [
+        14.406564017540118,
+        9.898785716882053,
+        6.037098341782795
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.016116986070537968,
+        0.012483969696591773
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 19,
+      "wall_seconds": 3.1152296669897623,
+      "cpu_seconds": 3.092854,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1520238592,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1004_m400_published.npz",
+      "original_cache_sha256": "86271b42d434789d511de9085a1b70d473b22e926fd41d19c17a88d949fb2836",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.0001546191111773884,
+        0.0003007473775726917
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1005,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00018245144181239863,
+        5.876027162990062e-05,
+        0.00045305141286321486
+      ],
+      "initial_ell": [
+        22.865890477805852,
+        22.865890477927824,
+        22.86589047764902
+      ],
+      "hp_var": [
+        0.0002536386555699854,
+        4.179179504929937e-05,
+        0.00022580289890459214
+      ],
+      "hp_ell": [
+        8.751025370197244,
+        10.443972614463858,
+        6.257745594983263
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.012021739495822378,
+        0.01831341114247106
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 15,
+      "wall_seconds": 3.0473481670051115,
+      "cpu_seconds": 3.0205580000000003,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1557168128,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1005_m400_published.npz",
+      "original_cache_sha256": "d769d45a913791cb919d20b8ddc7eff20efa8a89d332c42fb86d2fef9b29f651",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        7.003518026641939e-05,
+        0.00015000693487546594
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1006,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00017875133475900534,
+        8.66187865990022e-05,
+        0.0006887716072034669
+      ],
+      "initial_ell": [
+        30.05899971679684,
+        30.058999716859212,
+        30.05899970862064
+      ],
+      "hp_var": [
+        0.00018320812017952543,
+        7.910632795282117e-05,
+        0.00040366996587869
+      ],
+      "hp_ell": [
+        7.421143374960228,
+        5.822254673189464,
+        7.7567860523152925
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.010693441921976332,
+        0.006340100100578381
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 18,
+      "wall_seconds": 3.1312515000026906,
+      "cpu_seconds": 3.1122099999999993,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1649606656,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1006_m400_published.npz",
+      "original_cache_sha256": "a6bbf01bb82c8e5509cb300b2047c96f97be62af1b1a8afd7e73ea293ab758fe",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        4.468141343656751e-05,
+        7.303751802397026e-05
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1007,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00010088679910057982,
+        9.333885864266568e-05,
+        0.00023553382685624622
+      ],
+      "initial_ell": [
+        27.859229864707057,
+        27.859229864707988,
+        27.859229877988355
+      ],
+      "hp_var": [
+        0.00019329993942309272,
+        8.210273009020132e-05,
+        0.0003079705568927899
+      ],
+      "hp_ell": [
+        6.235530976687638,
+        6.3572525010949565,
+        5.1938744447889915
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.012664004855861602,
+        0.014050907564405059
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 16,
+      "wall_seconds": 3.095658332997118,
+      "cpu_seconds": 3.075628,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1625178112,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1007_m400_published.npz",
+      "original_cache_sha256": "beeec62b6f9c1ba16647b91c606986b04ac6fae1bde4dbbdbccf0fb43ea309a0",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.0001967218806815975,
+        0.0003419081021888712
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1008,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00012786413030973012,
+        4.6884500310000027e-05,
+        0.00017172236974495736
+      ],
+      "initial_ell": [
+        26.52224069903019,
+        26.522240699088787,
+        26.522240697807753
+      ],
+      "hp_var": [
+        0.00030071908715418157,
+        5.207055477095058e-05,
+        0.00020049238412520496
+      ],
+      "hp_ell": [
+        8.511275279488274,
+        11.246154900319434,
+        6.430621942592014
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.011746037316023333,
+        0.012894208348551062
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 15,
+      "wall_seconds": 2.988321957993321,
+      "cpu_seconds": 2.9814880000000024,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1649606656,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1008_m400_published.npz",
+      "original_cache_sha256": "8a610ef03768d77ce88e0c138c07f468e399e34f90e068358a9cff30b7a0f151",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.0001235868699745058,
+        0.0001882058443658199
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1009,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00012601111830143528,
+        9.058738922034075e-05,
+        0.0005556808517349863
+      ],
+      "initial_ell": [
+        28.294569291017595,
+        28.29456929103411,
+        28.29456928217561
+      ],
+      "hp_var": [
+        0.00021700752573906333,
+        7.240176101269629e-05,
+        0.0004123347933703281
+      ],
+      "hp_ell": [
+        8.610424323595145,
+        5.401161700126544,
+        7.822008575607206
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.012704445769295906,
+        0.0071833897256335065
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 17,
+      "wall_seconds": 3.1437875839910703,
+      "cpu_seconds": 3.1361779999999992,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1625178112,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1009_m400_published.npz",
+      "original_cache_sha256": "46eeedbce187d54ac341c0851d8ba76d3a39ce46d3f580a7f670a5f01fbede31",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.00012655461154121792,
+        5.9528587366264015e-05
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1010,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.0001239040394318032,
+        9.889292851505365e-05,
+        0.0003544383973796173
+      ],
+      "initial_ell": [
+        27.157332199904577,
+        27.15733219991015,
+        27.157332194174725
+      ],
+      "hp_var": [
+        0.00018479152308007615,
+        7.420151418854611e-05,
+        0.00037219516898515456
+      ],
+      "hp_ell": [
+        11.70198530698542,
+        6.920086900750887,
+        7.204633380873361
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.012506279326701295,
+        0.011475237577248812
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 17,
+      "wall_seconds": 3.0672979169903556,
+      "cpu_seconds": 3.0579849999999986,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1649606656,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1010_m400_published.npz",
+      "original_cache_sha256": "3e0afd90d0eadec3787cf4552ddaaced93bd8846127dd80d13fec79ca031a682",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.00011439755596497243,
+        7.906583998489405e-05
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1011,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        7.141726780353332e-05,
+        6.802768135983912e-05,
+        0.00026092570887479465
+      ],
+      "initial_ell": [
+        23.35192564647051,
+        23.351925646469294,
+        23.351925646095026
+      ],
+      "hp_var": [
+        0.0005375019546862428,
+        5.514923778731191e-05,
+        0.00020738818957117104
+      ],
+      "hp_ell": [
+        14.064334704580405,
+        6.657047404664655,
+        7.019225171077644
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.010062595171059193,
+        0.008963352889153953
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 16,
+      "wall_seconds": 3.0295844999927795,
+      "cpu_seconds": 3.024917000000002,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1625178112,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1011_m400_published.npz",
+      "original_cache_sha256": "10f8fd7c7ae705824e14cf96b8f7e8a43bd56b8458f607d49314b49872632569",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.0001917460351202379,
+        9.514510720197136e-05
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1012,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00012939357491371337,
+        9.279074139886207e-05,
+        0.00019721815062097395
+      ],
+      "initial_ell": [
+        30.28140187036379,
+        30.281401870372434,
+        30.281401869048793
+      ],
+      "hp_var": [
+        0.00015061274120371903,
+        6.952663906873783e-05,
+        0.0002326438613585989
+      ],
+      "hp_ell": [
+        8.481129276725893,
+        6.660446425247234,
+        6.219137894159988
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.009380408082532708,
+        0.01728227246980255
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 16,
+      "wall_seconds": 2.9463176249992102,
+      "cpu_seconds": 2.9368099999999977,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1649606656,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1012_m400_published.npz",
+      "original_cache_sha256": "4ba1c470b249e25608f6e039a7a8b18eae140a161b065c68f5a943f82a62aec3",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        4.181894138560911e-05,
+        0.0001127311653926974
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1013,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00015727825781309374,
+        4.3629970214768794e-05,
+        0.0006488568885790315
+      ],
+      "initial_ell": [
+        24.910036043260714,
+        24.910036043348395,
+        24.910036034449533
+      ],
+      "hp_var": [
+        0.00018870152582635467,
+        4.0625120371122044e-05,
+        0.00041958702774747784
+      ],
+      "hp_ell": [
+        9.078444158033712,
+        5.517309173299498,
+        6.156066020235731
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.01635571630017564,
+        0.016067190965698006
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 20,
+      "wall_seconds": 3.27958091700566,
+      "cpu_seconds": 3.272302,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1625178112,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1013_m400_published.npz",
+      "original_cache_sha256": "00ef05ce334895309038d5cb44229a492e9c01fb246dfa61932725aec15a5b08",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.00017644569533808128,
+        8.738728775398597e-05
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1014,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00012576851226677615,
+        6.24636957475609e-05,
+        0.00034404179979399656
+      ],
+      "initial_ell": [
+        22.865868425842894,
+        22.865868425888284,
+        22.865868425430456
+      ],
+      "hp_var": [
+        0.0003110204903379336,
+        6.234890289922521e-05,
+        0.0002603407750978153
+      ],
+      "hp_ell": [
+        11.51884006617405,
+        10.03545531178778,
+        8.845445741604047
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.010228239728105533,
+        0.01341304984669633
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 16,
+      "wall_seconds": 2.9147040840034606,
+      "cpu_seconds": 2.9058499999999974,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1662992384,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1014_m400_published.npz",
+      "original_cache_sha256": "dd92e0c996fb9705759be7b0dc12b5f1b0b25263305ec2bc2044fc2d8b5e3f6a",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.00014993895639368177,
+        0.00016813616265209073
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1015,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00014355681473794273,
+        9.024196722218587e-05,
+        0.0004942356571856254
+      ],
+      "initial_ell": [
+        21.686530533823007,
+        21.686530533838777,
+        21.68653053162613
+      ],
+      "hp_var": [
+        0.0005758564364049948,
+        7.434237445584115e-05,
+        0.000463676416631416
+      ],
+      "hp_ell": [
+        13.98867193476638,
+        7.621704710422054,
+        8.077919085887311
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.01183203466399795,
+        0.01179836487441085
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 16,
+      "wall_seconds": 3.0309825830045156,
+      "cpu_seconds": 3.021369,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1645117440,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1015_m400_published.npz",
+      "original_cache_sha256": "454c618e44c0552bc4695b87a939978838cd675cd0b8a3b589e2356f9b37fa31",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.0006056365748457332,
+        0.00023778208573055652
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1016,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00014401499251138873,
+        8.111829835515391e-05,
+        0.0004956148175672728
+      ],
+      "initial_ell": [
+        26.59958888052724,
+        26.59958888056617,
+        26.599588876119874
+      ],
+      "hp_var": [
+        0.00027865224657571693,
+        9.89892325336247e-05,
+        0.0002395027454487914
+      ],
+      "hp_ell": [
+        7.700664323986052,
+        7.318439168322322,
+        6.329542041270187
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.01353820149581972,
+        0.012629064931042664
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 16,
+      "wall_seconds": 3.114185375001398,
+      "cpu_seconds": 3.099722,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1714798592,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1016_m400_published.npz",
+      "original_cache_sha256": "f7207e836184a4eac8328b07206a3cd2f6411ca1472ea658e7d5c3d1553b2e38",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        6.951485233225828e-05,
+        0.0001177376810926954
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1017,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00010881067960759146,
+        3.52696763475e-05,
+        0.0004346754187885344
+      ],
+      "initial_ell": [
+        30.741028700039177,
+        30.74102870008038,
+        30.74102869946012
+      ],
+      "hp_var": [
+        0.0001581648418837001,
+        4.274237185377608e-05,
+        0.0003402478145067004
+      ],
+      "hp_ell": [
+        8.901731080866176,
+        10.073855442101577,
+        9.72713438148902
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.01153864344078239,
+        0.014625266522332597
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 14,
+      "wall_seconds": 3.019095749987173,
+      "cpu_seconds": 3.0004279999999994,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1645117440,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1017_m400_published.npz",
+      "original_cache_sha256": "0473d25d456fc0ae4176c0d38accc3420008b229e1bebbfe324eae10b072be9f",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.00012723661208990586,
+        0.0001697980364297161
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1018,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00022095679891209324,
+        6.533826552981255e-05,
+        0.000740959858430679
+      ],
+      "initial_ell": [
+        21.8588587197374,
+        21.85885871971064,
+        21.85885870682531
+      ],
+      "hp_var": [
+        0.0003547731260488003,
+        4.457488726444437e-05,
+        0.00036407353256950577
+      ],
+      "hp_ell": [
+        10.698469074483315,
+        8.97006305555062,
+        7.3671041283965
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.012028515295739728,
+        0.0055165018459630705
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 17,
+      "wall_seconds": 3.2182457500020973,
+      "cpu_seconds": 3.2062560000000033,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1714798592,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1018_m400_published.npz",
+      "original_cache_sha256": "88bb6c561bad7deb45290f62901b071517765cef11c92ac04a2f0d72c8345e55",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.0001291450745557858,
+        0.00012744567106154348
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "meinong",
+      "seed": 1019,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 20,
+      "n_sar_a": 8790,
+      "n_sar_d": 10419,
+      "initial_var": [
+        0.00021243042549842257,
+        9.012415700968977e-05,
+        0.0007322760527925637
+      ],
+      "initial_ell": [
+        21.894896518718603,
+        21.894896518838106,
+        21.894896499805387
+      ],
+      "hp_var": [
+        0.0003825486170497625,
+        7.937469553222748e-05,
+        0.0003790785800894108
+      ],
+      "hp_ell": [
+        12.615029429243398,
+        6.4442769743035955,
+        5.792564696436302
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        35.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "archived-point-standard-deviation",
+        "archived-point-standard-deviation"
+      ],
+      "fallback_sigma_m": [
+        0.014799610498681493,
+        0.013586472898021592
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 17,
+      "wall_seconds": 3.208898999990197,
+      "cpu_seconds": 3.198771999999998,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1645117440,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2",
+        "sar_a.csv": "c7442b35e10900e28dc3554ef2dca023e4e852e0bbff7b5d06298c936c5c5c03",
+        "sar_d.csv": "15376f97370690f6e2408a3f26f4df88770b669620add34ebc4ac8071d28097a"
+      },
+      "original_cache": "results/gentoo_meinong_s1019_m400_published.npz",
+      "original_cache_sha256": "5ada5aa42e132a1acfdd8768a656b58809f517fa362ff60528d89c44a154bfe1",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.00032959291233773495,
+        7.141249864437685e-05
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1000,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.03265592402510923,
+        0.009063125481987032,
+        0.0002586366449850648
+      ],
+      "initial_ell": [
+        42.56586543121606,
+        42.565881287842316,
+        42.565881561645575
+      ],
+      "hp_var": [
+        0.006094096428089685,
+        0.006571878375978732,
+        0.0005001168238385587
+      ],
+      "hp_ell": [
+        13.765326539171486,
+        19.452416660526325,
+        2.882155912089385
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.00863337705571351,
+        0.006574906754641122
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 37,
+      "wall_seconds": 5.197985416991287,
+      "cpu_seconds": 5.11356,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1907507200,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1000_m400_published.npz",
+      "original_cache_sha256": "6a1266cb4ddd632dbd7d29dea74217352326e6119c7aee2d21684ef68fd9448c",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        4.2185022842397384e-05,
+        3.8978236108211384e-07
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1001,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.0017742072301682513,
+        0.006230569759218306,
+        6.839654662061474e-05
+      ],
+      "initial_ell": [
+        56.17917504535804,
+        56.17917463591936,
+        56.1791750720482
+      ],
+      "hp_var": [
+        0.0027367295824141827,
+        0.005462548807782512,
+        0.0006628466238409233
+      ],
+      "hp_ell": [
+        12.041282325276557,
+        22.277989672570076,
+        98.71526215471064
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.007785284643001253,
+        0.006682015542246202
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 23,
+      "wall_seconds": 4.572349834008492,
+      "cpu_seconds": 4.487783999999998,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1882112000,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1001_m400_published.npz",
+      "original_cache_sha256": "5d0443b332e3c7706dbd98df9db56fbe252a64057c729475ef43d0157b4427f9",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        2.635441572959585e-07,
+        1.3758015148732095e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1003,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.0013520195817011873,
+        0.0023794407834937855,
+        5.068219997843568e-05
+      ],
+      "initial_ell": [
+        56.17312691744115,
+        56.17312690907393,
+        56.173126920173424
+      ],
+      "hp_var": [
+        0.002891366232632162,
+        0.0015743933245660226,
+        4.2426169376479994e-05
+      ],
+      "hp_ell": [
+        27.050264674245707,
+        35.42711149221804,
+        25.35390193302836
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.01514656489729948,
+        0.004932911797627405
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 21,
+      "wall_seconds": 4.271179166986258,
+      "cpu_seconds": 4.2104479999999995,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2013233152,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1003_m400_published.npz",
+      "original_cache_sha256": "4aeb09d8b51f24e298f6a7ed3ad60b7c19f324ea4bc1ded82a57780e873604c1",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        5.9451490011982674e-05,
+        1.0819183079713302e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1002,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.006070156220728458,
+        0.0027803046412764386,
+        6.699097096160015e-05
+      ],
+      "initial_ell": [
+        56.60462517883652,
+        56.60462543990007,
+        56.60462546335206
+      ],
+      "hp_var": [
+        0.009117182713992618,
+        0.0023360843018376456,
+        9.5385360075515e-05
+      ],
+      "hp_ell": [
+        15.512171882588829,
+        31.15609037383509,
+        53.736697936548616
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.009106657524415014,
+        0.00425218792248223
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 27,
+      "wall_seconds": 4.441365708000376,
+      "cpu_seconds": 4.386129999999994,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 1998880768,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1002_m400_published.npz",
+      "original_cache_sha256": "8198f20fd477ef0962143ed60cff18454e9a593210fccf305417fbf66b225049",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        1.3003395922840666e-05,
+        1.391860543303175e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1004,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.001122753716398327,
+        0.0007633715285369842,
+        5.129011481724289e-05
+      ],
+      "initial_ell": [
+        62.413733949043284,
+        62.41373394847801,
+        62.41373394985844
+      ],
+      "hp_var": [
+        0.002775772104005416,
+        0.0007175319573890692,
+        4.463177230400041e-05
+      ],
+      "hp_ell": [
+        17.419260432557433,
+        27.053256451105916,
+        46.208803902239374
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.011195227924737062,
+        0.005120385542270509
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 22,
+      "wall_seconds": 4.337907708992134,
+      "cpu_seconds": 4.283221000000005,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2088255488,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1004_m400_published.npz",
+      "original_cache_sha256": "3eaaa9fba3e5cc94f10fd0138d4e1f43c951b7c1ea045b1072070cd491280e04",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        1.1215969660945471e-05,
+        7.671374217567417e-07
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1005,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.0028582475684689928,
+        0.004738177122506763,
+        5.360199956431398e-05
+      ],
+      "initial_ell": [
+        58.34457030097503,
+        58.344570219169555,
+        58.34457042520229
+      ],
+      "hp_var": [
+        0.005566117543969691,
+        0.004873578025035251,
+        7.104862909815111e-05
+      ],
+      "hp_ell": [
+        9.356257573872016,
+        23.848314984576163,
+        59.329883471386125
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.003,
+        0.0068944242918744
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 38,
+      "wall_seconds": 4.988446666990058,
+      "cpu_seconds": 4.936582000000001,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2087501824,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1005_m400_published.npz",
+      "original_cache_sha256": "eadb1bc455bde5e5cd9b5c3e62927b2580c4ac7dd3d5bd75b0fa2a7239770d76",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        7.459155966670094e-05,
+        4.408309275810707e-07
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1006,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.02535987426406304,
+        0.003652801002549576,
+        0.00013662607431454789
+      ],
+      "initial_ell": [
+        61.981757686778636,
+        61.981766756866456,
+        61.98176694268323
+      ],
+      "hp_var": [
+        0.015457473402996452,
+        0.007261206926482812,
+        0.000224700511111794
+      ],
+      "hp_ell": [
+        13.098238802598804,
+        24.185359481451208,
+        19.95143333818039
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.00796077948631836,
+        0.005861687688744131
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 25,
+      "wall_seconds": 4.683904291989165,
+      "cpu_seconds": 4.627163000000003,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2154037248,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1006_m400_published.npz",
+      "original_cache_sha256": "97f72f56fd4cf0f1c651782b115a517db41151b4763aa471190a855c27c63a19",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        1.1028510506115412e-05,
+        5.420398409179683e-07
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1007,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.004564664186727241,
+        0.0014884348033893503,
+        6.342487406239841e-05
+      ],
+      "initial_ell": [
+        60.47441276028561,
+        60.47441297238,
+        60.4744129972737
+      ],
+      "hp_var": [
+        0.010609732657695358,
+        0.0009969234258309114,
+        3.421628007009194e-05
+      ],
+      "hp_ell": [
+        7.965642993196067,
+        27.12591289820848,
+        49.298740257294305
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.005088159899374259,
+        0.00867025708320684
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 25,
+      "wall_seconds": 4.65274325000064,
+      "cpu_seconds": 4.5660019999999975,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2087501824,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1007_m400_published.npz",
+      "original_cache_sha256": "b0f88ac9348ee6c729ebc4fdf02a0cbf20f5dbec2141e889defb5a0991b3a70f",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.0001000037293241939,
+        1.1089290834730148e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1008,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.006642914558499596,
+        0.000431953488469117,
+        9.421551089533421e-05
+      ],
+      "initial_ell": [
+        62.71445398068478,
+        62.71445410660263,
+        62.71445410686461
+      ],
+      "hp_var": [
+        0.004711883801895198,
+        0.00029415147431177934,
+        7.242330460802922e-05
+      ],
+      "hp_ell": [
+        14.142198844109865,
+        29.66800644181781,
+        38.08715657072702
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.007910986892171123,
+        0.00888644130404382
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 20,
+      "wall_seconds": 4.280321582991746,
+      "cpu_seconds": 4.260500999999998,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2154037248,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1008_m400_published.npz",
+      "original_cache_sha256": "c003f97c6780b8aa0e3fc5619467df43b44614ef67a0b56d41032806431d02df",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        4.9792632885362715e-05,
+        1.8647606309651898e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1009,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.001628962415784025,
+        0.0019863877190893506,
+        5.228512623544087e-05
+      ],
+      "initial_ell": [
+        63.70921431106801,
+        63.70921429970582,
+        63.70921434051935
+      ],
+      "hp_var": [
+        0.0029684459317040716,
+        0.0031829227611455814,
+        9.55447688262845e-05
+      ],
+      "hp_ell": [
+        2.870750284572684,
+        33.41306423299964,
+        28.095079337954196
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.013243335923050312,
+        0.004492766469661277
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 31,
+      "wall_seconds": 4.672909375003655,
+      "cpu_seconds": 4.6582209999999975,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2087501824,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1009_m400_published.npz",
+      "original_cache_sha256": "2cb416fc1e77573aa706ae5c726c0c4272c4202bc78cfe1897da94c1b51377c1",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        6.854984193157068e-05,
+        8.784130440461779e-07
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1010,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.002357409351567875,
+        0.004521360727019647,
+        5.9063549846568904e-05
+      ],
+      "initial_ell": [
+        62.41373389767104,
+        62.41373367251366,
+        62.41373394985738
+      ],
+      "hp_var": [
+        0.007417107270859009,
+        0.005842524213547073,
+        5.197614147462134e-05
+      ],
+      "hp_ell": [
+        14.023297891417439,
+        22.15644187310687,
+        39.4212687149925
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.0078062729209088175,
+        0.005503569939212857
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 30,
+      "wall_seconds": 4.645973500009859,
+      "cpu_seconds": 4.6227969999999985,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2154037248,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1010_m400_published.npz",
+      "original_cache_sha256": "3e6b8e782f5b0e7006655030900ae455e2febeb94b4a122d5e962ff710114cbf",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        3.8065565188256326e-05,
+        3.3546434730774566e-07
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1011,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.029902486361911854,
+        0.008071560033151397,
+        0.00024741987556232785
+      ],
+      "initial_ell": [
+        46.64279921600982,
+        46.64281148939111,
+        46.642812576588376
+      ],
+      "hp_var": [
+        0.005896708145379097,
+        0.009726344274632611,
+        0.00011539228672507041
+      ],
+      "hp_ell": [
+        17.169115282560007,
+        16.308230662013425,
+        14.073884016333931
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.006199196613478823,
+        0.01119743874220416
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 30,
+      "wall_seconds": 4.81765795800311,
+      "cpu_seconds": 4.8060839999999985,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2119335936,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1011_m400_published.npz",
+      "original_cache_sha256": "58bd5bf8d92c289c6d322bcf94bf7dd3410b720589f08bf41fffb2d8374f6331",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.00031913356374599355,
+        2.3722327189661108e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1012,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.029378075920671518,
+        0.006385739863233758,
+        0.00023432789192001012
+      ],
+      "initial_ell": [
+        54.98138626262021,
+        54.981396194427816,
+        54.98139679994395
+      ],
+      "hp_var": [
+        0.006148793536629652,
+        0.005450114731448894,
+        0.0003096227112939402
+      ],
+      "hp_ell": [
+        16.815189544011,
+        21.445018531242216,
+        29.09476398259287
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.010313529936267472,
+        0.007993870405260938
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 27,
+      "wall_seconds": 4.431895625006291,
+      "cpu_seconds": 4.411970999999994,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2154037248,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1012_m400_published.npz",
+      "original_cache_sha256": "5cfb61a2cdc495a675334f35eaf0f97f6609279dc1a5a4fd7c5a3cf870e2eadd",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        2.711619780897817e-05,
+        1.622814935785255e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1013,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.0028315918335975357,
+        0.0024694124564569667,
+        6.465577997129368e-05
+      ],
+      "initial_ell": [
+        55.01855649518536,
+        55.01855648152729,
+        55.01855649376011
+      ],
+      "hp_var": [
+        0.009464760055537143,
+        0.003907173072237658,
+        5.422516214124845e-05
+      ],
+      "hp_ell": [
+        5.915586513984461,
+        40.63908543587013,
+        30.58895006308332
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.00668605119284507,
+        0.010788646553080023
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 26,
+      "wall_seconds": 4.588684000002104,
+      "cpu_seconds": 4.566278000000004,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2186084352,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1013_m400_published.npz",
+      "original_cache_sha256": "f8ad97f56564c6ddf2b89528cfd777ae6aad84bcb7826eebbd93212a2823a704",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        8.585837956626499e-05,
+        2.2509677687770901e-07
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1014,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.0010376070848579777,
+        0.0053432279620327285,
+        5.1298603728638706e-05
+      ],
+      "initial_ell": [
+        58.17379242443929,
+        58.173792153528225,
+        58.17379243442902
+      ],
+      "hp_var": [
+        0.003027670677463482,
+        0.006229137687551327,
+        0.0002963544202564417
+      ],
+      "hp_ell": [
+        16.56202069880641,
+        27.84712504013307,
+        100.00000000000004
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.005503289858063121,
+        0.0035235416797469794
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 27,
+      "wall_seconds": 4.637365749993478,
+      "cpu_seconds": 4.611660999999998,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2186706944,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1014_m400_published.npz",
+      "original_cache_sha256": "28a2fa3e62d1ee067848c4f416b9ac8d5bca5d867da6cf9e87ca507868c5d5ce",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        1.365611308143562e-06,
+        1.7744363245107697e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1015,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.0010260171909744439,
+        0.002892577455278506,
+        2.9677998222222218e-05
+      ],
+      "initial_ell": [
+        58.28208273983971,
+        58.28208263795326,
+        58.28208274136353
+      ],
+      "hp_var": [
+        0.01075790687578235,
+        0.002733039702116197,
+        3.58645915072296e-05
+      ],
+      "hp_ell": [
+        11.19133592832367,
+        27.81129108867789,
+        50.71315704251068
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.00790260290352245,
+        0.009167915915924744
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 24,
+      "wall_seconds": 4.5577647919999436,
+      "cpu_seconds": 4.512062,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2186084352,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1015_m400_published.npz",
+      "original_cache_sha256": "7755a1db3a063e9db1d3fc00ce2644e86432976c0541f40cf49de76b3a954b29",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        9.054570685228594e-05,
+        1.351981746444686e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1016,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.004176500005137552,
+        0.005009612603906665,
+        6.075649984726257e-05
+      ],
+      "initial_ell": [
+        58.230172366410045,
+        58.230172262679126,
+        58.230172565264965
+      ],
+      "hp_var": [
+        0.0068577350823388755,
+        0.0823199994303152,
+        3.4938790724978363e-05
+      ],
+      "hp_ell": [
+        1.0,
+        15.562118590432348,
+        51.09070858323723
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.004068378920518997,
+        0.008858612808377176
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 25,
+      "wall_seconds": 4.682603959008702,
+      "cpu_seconds": 4.6425179999999955,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2278490112,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1016_m400_published.npz",
+      "original_cache_sha256": "c3d91e992b7d2e7b3f9364e08fc18117d9ac49321f8ceeee961caf6684383a47",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        4.337511695834298e-05,
+        1.6639393527265178e-07
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1017,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.00505995766760075,
+        0.0031022585053664697,
+        5.3244344283458364e-05
+      ],
+      "initial_ell": [
+        59.980187520956484,
+        59.98018748576015,
+        59.98018757979214
+      ],
+      "hp_var": [
+        0.014862442126551252,
+        0.00210319690998972,
+        1.657714833989588e-05
+      ],
+      "hp_ell": [
+        6.669692693254846,
+        35.20232065718461,
+        33.83405754002511
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.008885642112649503,
+        0.003
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 29,
+      "wall_seconds": 4.61422395799309,
+      "cpu_seconds": 4.586034999999995,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2186084352,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1017_m400_published.npz",
+      "original_cache_sha256": "1e6834deebfab563452a39178981c4352ef9bbd5fa79a9a1b930a290660e056c",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        8.241351282316494e-05,
+        1.9542942860384382e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1018,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.007024182430240074,
+        0.004014050601882675,
+        9.065730393240178e-05
+      ],
+      "initial_ell": [
+        48.919661579070265,
+        48.91966145062325,
+        48.9196617238723
+      ],
+      "hp_var": [
+        0.004573980742951576,
+        0.0066500060441342795,
+        9.967767433157395e-05
+      ],
+      "hp_ell": [
+        12.983457684328124,
+        25.766499206908037,
+        41.02018007753986
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.0074515342030448935,
+        0.006526358286956744
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 28,
+      "wall_seconds": 4.725171333004255,
+      "cpu_seconds": 4.7022659999999945,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2278490112,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1018_m400_published.npz",
+      "original_cache_sha256": "b85a00c0c645498a236619d76d57815862a4e1345f19bbaca43e5e2daa26593a",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        0.00025444567138870056,
+        1.6588547276027987e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    },
+    {
+      "method": "Gentoo SLFM-IVM v0.1.3",
+      "event": "ridgecrest",
+      "seed": 1019,
+      "active_budget": 400,
+      "active_selected": 400,
+      "n_training_stations": 15,
+      "n_sar_a": 14022,
+      "n_sar_d": 14173,
+      "initial_var": [
+        0.037792995015893616,
+        0.007036880693863025,
+        0.0002782803571453982
+      ],
+      "initial_ell": [
+        61.068224978063846,
+        61.06824467220951,
+        61.068245346195546
+      ],
+      "hp_var": [
+        0.010717676220028787,
+        0.005484406548793209,
+        0.00012362859661213424
+      ],
+      "hp_ell": [
+        13.533037740732821,
+        11.150863672958172,
+        12.335955240083356
+      ],
+      "jitter_m2": 1e-06,
+      "ell_bounds_km": [
+        1.0,
+        100.0
+      ],
+      "maxiter": 200,
+      "sigma_source": [
+        "training-residual-MAD-floor3mm",
+        "training-residual-MAD-floor3mm"
+      ],
+      "fallback_sigma_m": [
+        0.0042551021795809805,
+        0.008803839497198408
+      ],
+      "optimize_success": true,
+      "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "optimize_iterations": 34,
+      "wall_seconds": 5.066321541991783,
+      "cpu_seconds": 5.05763300000001,
+      "numerical_thread_limits": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1"
+      },
+      "peak_rss_bytes": 2186084352,
+      "stopping": "published-demo",
+      "stopping_gain_tol": 0.0005,
+      "stopping_var_tol": 0.0012,
+      "stopping_min_insar": 800,
+      "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+      "implementation_notes": [
+        "Preserved upstream source",
+        "Original combined InSAR tags",
+        "Original published stopping tolerances",
+        "Restore optimizer returned hyperparameters",
+        "Full posterior cross-component covariance computed and diagonal checked against upstream"
+      ],
+      "condition": "matched-datum",
+      "exploratory_review_addition": true,
+      "source_sha256": {
+        "stations.npz": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+        "sar_a.csv": "4d59166cd8ecb9a89a7f0e84224c636789ada88cdb0ac63cc2c1695981af1e3a",
+        "sar_d.csv": "4e621ae0287b03ca21236f0d1d4618d9e0e7fec9fafce6be9b04a7df31cf3b8d"
+      },
+      "original_cache": "results/gentoo_ridgecrest_s1019_m400_published.npz",
+      "original_cache_sha256": "cbcda3f743b626f829e39a0e80531d5583fd88e0294f3d1524488fb3f2e5d230",
+      "datum_fitting": "Exact OAC training-only robust planes; evaluated at each SAR/station coordinate",
+      "plane_label_isolation_exact": true,
+      "station_matches_oac_corrected_los": true,
+      "max_idw_plane_centroid_difference_m": [
+        9.406854334060005e-05,
+        1.1386923592093812e-06
+      ],
+      "noise_note": "Archived Meinong sigma unchanged. Missing Ridgecrest scale is re-estimated from corrected training residuals by the unchanged wrapper."
+    }
+  ],
+  "paired_interval_interpretation": "Monte Carlo uncertainty over role assignments of fixed networks, not new events or stations."
+}

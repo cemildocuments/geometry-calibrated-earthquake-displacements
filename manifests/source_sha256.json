@@ -1,0 +1,24 @@
+{
+  "algorithm": "SHA256",
+  "scope": "Original observation files, source notices, and unmodified upstream implementation",
+  "files": {
+    "data/meinong/raw/LICENSE.Gentoo": "fe3cf55ae9eb5c529c301d833aa5f14f0915226a5548798aa207d6ee7b18d1ba",
+    "data/meinong/raw/ascending_data.csv": "eb529e406c1128d1a9c4cd94bede67e1babab7e12b164414c2f74ad98892f3e4",
+    "data/meinong/raw/descending_data.csv": "8a81e205770518d1badf7ca8ba2822a720186dddc6e3c15a037e7e20aa462b44",
+    "data/meinong/raw/gnss_data.csv": "6e1e2307814fbf114f8a74d4da4903f8d248f304665c579186e6d529561de30d",
+    "data/ridgecrest/raw/GPS_Foreshock.lldet": "5b1ee9ff44a78005ff0d52452a12068b40d4a3b56d6c08b8709ea836a1afd12e",
+    "data/ridgecrest/raw/GPS_Mainshock.lldet": "2352f23a0d3df790e3aff2283f7f7cac43720d7378068a2ad01e716c4b40ad4a",
+    "data/ridgecrest/raw/LICENSE.source.txt": "e070c372425ba1b6b56443dfb783c7081206909701dd4fecb1492279cddea1e5",
+    "data/ridgecrest/raw/sar_a.grd": "7c778bc5dc1eafc1e1477e8d75168a5d2377f809e33401bd1e352948a04120ab",
+    "data/ridgecrest/raw/sar_a_downsample.txt": "406f325145991e64c5172752c8a82a3f5aa71b4e33ad6d36aa52dcb83755583e",
+    "data/ridgecrest/raw/sar_d.grd": "ce4da13206309c64059ab56ce13e90fa9fcce2b7ca6d79cfdde885f59d454a0b",
+    "data/ridgecrest/raw/sar_d_downsample.txt": "621b48cde9b89b9df1c8565258acc4d825cfea85b47b167d1a9ef1d98fdea3f2",
+    "vendor/gentoo/LICENSE": "fe3cf55ae9eb5c529c301d833aa5f14f0915226a5548798aa207d6ee7b18d1ba",
+    "vendor/gentoo/UPSTREAM.json": "d0022fab733c3b8149120b690701c5f8e35ea2e6a7e69caf1273b7019b030f79",
+    "vendor/gentoo/datasets.py": "4c4e35b7133c19d46a6a09244125d74a6b11a86dfb6af74831122a08e54b3dee",
+    "vendor/gentoo/fusion_models.py": "03d1836be2e9b3e9e84552d043c7a89753e1e97ee1f56dc8922fa24a9ddf1722",
+    "vendor/gentoo/kernels.py": "c5e23f014642b41dfeebfc8f27111e751d93a8744903d46be979fcd54e2f946e",
+    "vendor/gentoo/utilities.py": "7a30fd57ed23bbb04ba5fe63aff4d2490be621be9d5bd4f77baffbdbad63b7af",
+    "vendor/gentoo/variography.py": "79759ed44517a23d9a5e8cbf10ba39bff9452a94739285583eca2eeb65981689"
+  }
+}

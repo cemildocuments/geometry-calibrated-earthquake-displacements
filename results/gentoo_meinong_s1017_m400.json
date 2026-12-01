@@ -1,0 +1,50 @@
+{
+  "method": "Gentoo SLFM-IVM v0.1.3",
+  "event": "meinong",
+  "seed": 1017,
+  "active_budget": 400,
+  "active_selected": 400,
+  "n_training_stations": 20,
+  "n_sar_a": 8790,
+  "n_sar_d": 10419,
+  "initial_var": [
+    0.00010881067960759146,
+    3.52696763475e-05,
+    0.0004346754187885344
+  ],
+  "initial_ell": [
+    30.741028700039177,
+    30.74102870008038,
+    30.74102869946012
+  ],
+  "hp_var": [
+    0.00013737498345319052,
+    4.2732574288886564e-05,
+    0.0001630172696257501
+  ],
+  "hp_ell": [
+    7.927032494344921,
+    9.990902446857781,
+    3.6537475154413666
+  ],
+  "jitter_m2": 1e-06,
+  "ell_bounds_km": [
+    1.0,
+    35.0
+  ],
+  "maxiter": 100,
+  "optimize_success": true,
+  "optimize_message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "optimize_iterations": 17,
+  "wall_seconds": 3.700681791000534,
+  "cpu_seconds": 3.5378960000000017,
+  "covariance": "Full 3x3 posterior; future GNSS diagonal variance added for observation target",
+  "implementation_notes": [
+    "Preserved upstream source",
+    "Separate track tags for balanced active-set selection",
+    "Zero early-stop thresholds impose stated active budget",
+    "Restore optimizer returned hyperparameters",
+    "Full posterior cross-component covariance computed and diagonal checked against upstream"
+  ],
+  "stations_sha256": "73e7b62c8a88eeb6a5f1681c522b75cc436f52701241ce681fc4b1fadd785fb2"
+}

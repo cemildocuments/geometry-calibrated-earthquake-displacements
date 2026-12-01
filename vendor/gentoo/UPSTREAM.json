@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/edszyman/Gentoo",
+  "tag": "v0.1.3",
+  "doi": "10.5281/zenodo.18850261",
+  "article": "10.1093/gji/ggag109",
+  "sha256": {
+    "datasets.py": "4c4e35b7133c19d46a6a09244125d74a6b11a86dfb6af74831122a08e54b3dee",
+    "variography.py": "79759ed44517a23d9a5e8cbf10ba39bff9452a94739285583eca2eeb65981689",
+    "fusion_models.py": "03d1836be2e9b3e9e84552d043c7a89753e1e97ee1f56dc8922fa24a9ddf1722",
+    "kernels.py": "c5e23f014642b41dfeebfc8f27111e751d93a8744903d46be979fcd54e2f946e",
+    "utilities.py": "7a30fd57ed23bbb04ba5fe63aff4d2490be621be9d5bd4f77baffbdbad63b7af"
+  }
+}

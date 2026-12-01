@@ -1,0 +1,47 @@
+{
+  "event": "2019 Ridgecrest earthquake sequence",
+  "dataset": "ridgecrest_geometry_domain",
+  "derived_from": "../ridgecrest/stations.npz",
+  "primary_sha256": "61635287aa8b43f369318d3ec8816a0957f258a1bab0a60dc0722ba93f15ddb2",
+  "n_eligible": 27,
+  "n_primary": 39,
+  "filter": "Station geographic coordinates inside bounding boxes of both original look-vector sources; no displacement values used",
+  "source_geometry_bounds": {
+    "a": [
+      [
+        -118.4303,
+        35.1621
+      ],
+      [
+        -116.38,
+        36.943
+      ]
+    ],
+    "d": [
+      [
+        -118.4254,
+        35.1609
+      ],
+      [
+        -116.2686,
+        36.8703
+      ]
+    ]
+  },
+  "source_metadata": "../ridgecrest/provenance.json",
+  "excluded_station_ids": [
+    "RC012",
+    "RC013",
+    "RC018",
+    "RC020",
+    "RC024",
+    "RC025",
+    "RC026",
+    "RC027",
+    "RC028",
+    "RC029",
+    "RC034",
+    "RC070"
+  ],
+  "limitations": "Bounds filter reduces geometry extrapolation; it does not prove interpolation inside the irregular source-point convex hull or eliminate geometry approximation error."
+}

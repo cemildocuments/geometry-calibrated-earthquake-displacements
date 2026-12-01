@@ -1,0 +1,142 @@
+[
+  {
+    "event": "meinong",
+    "seed": 1000,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1000_m1200_published.npz",
+    "cached": true
+  },
+  {
+    "event": "meinong",
+    "seed": 1001,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1001_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1002,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1002_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1003,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1003_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1004,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1004_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1005,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1005_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1006,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1006_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1007,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1007_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1008,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1008_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1009,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1009_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1010,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1010_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1011,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1011_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1012,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1012_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1013,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1013_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1014,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1014_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1015,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1015_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1016,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1016_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1017,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1017_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1018,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1018_m1200_published.npz",
+    "cached": false
+  },
+  {
+    "event": "meinong",
+    "seed": 1019,
+    "active": 1200,
+    "path": "results/gentoo_meinong_s1019_m1200_published.npz",
+    "cached": false
+  }
+]

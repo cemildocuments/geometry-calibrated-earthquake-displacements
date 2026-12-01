@@ -1,0 +1,20 @@
+{
+  "arguments": {
+    "datasets": [
+      "meinong",
+      "ridgecrest"
+    ],
+    "modes": [
+      "random",
+      "spatial"
+    ],
+    "repeats": 200,
+    "workers": 8,
+    "alpha": 0.1
+  },
+  "fits": 800,
+  "wall_seconds": 4.434268291995977,
+  "selection": "ASC LOS, DESC LOS and local null fixed by geometry; no direction selection from outcomes",
+  "interpretation": "Projected-reference coverage is not full joint-set coverage",
+  "status": "Exploratory analysis added during second reviewer-style assessment"
+}

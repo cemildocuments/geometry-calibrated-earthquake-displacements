@@ -1,0 +1,42 @@
+{
+  "version": "1.1.0",
+  "datasets": [
+    "meinong",
+    "ridgecrest"
+  ],
+  "base_workers": 8,
+  "gentoo_workers": 2,
+  "published_blas_threads": 4,
+  "primary_repeats": 200,
+  "simulation_repeats_per_scenario": 100,
+  "level_repeats": 200,
+  "sensitivity_repeats": 200,
+  "gentoo_active_sizes": [
+    400,
+    1200
+  ],
+  "gentoo_start_seed": 1000,
+  "gentoo_count": 20,
+  "gentoo_maxiter": 200,
+  "published_active_budget": 8000,
+  "published_seed": 1000,
+  "perturbation_start_seed": 1000,
+  "perturbation_count": 6,
+  "perturbation_amplitudes_mm": [
+    0,
+    10,
+    30
+  ],
+  "perturbation_workers": 2,
+  "gentoo_balanced_maxiter": 100,
+  "published_maxiter": 200,
+  "perturbation_active_size": 400,
+  "perturbation_maxiter": 100,
+  "published_blas_threads_by_event": {
+    "meinong": 4,
+    "ridgecrest": 2
+  },
+  "directional_repeats": 200,
+  "matched_datum_count": 20,
+  "matched_datum_active_size": 400
+}

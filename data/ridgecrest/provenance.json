@@ -1,0 +1,162 @@
+{
+  "event": "2019 Ridgecrest earthquake sequence",
+  "n_stations": 92,
+  "n_eligible": 39,
+  "max_distance_km": 2.0,
+  "eligible_by_nearest_distance_km": {
+    "0.2": 38,
+    "0.5": 38,
+    "1": 38,
+    "2": 39,
+    "5": 40,
+    "10": 43
+  },
+  "sampling": "up to3nearest finite original raster pixels within radius; inverse-square-distance weighting; no GNSS values used",
+  "los_sigma": "NaN because source3475633does not provide per-pixel uncertainty. Original17107180LOS col8is a sampling ratio,not an uncertainty.",
+  "gnss_sigma": "Quadrature sum of source foreshock/mainshock standard errors; assumes independence,while their cross-event correlation is unavailable.",
+  "coordinates": "Local equirectangular distances with111.32km/degree andcos35.77 latitude factor,origin(-117.6,35.77)",
+  "station_id": "stable row identifiers because archived names absent",
+  "observation_units": "meters; look vectors dimensionless",
+  "source_sar": "https://zenodo.org/records/3475633 DOI10.5281/zenodo.3475633; MD5archive07f66e9e041453c5c5b1bb975f4111e7",
+  "source_gnss": "https://zenodo.org/records/17107180 DOI10.5281/zenodo.17107180; MD5archive090fc14d9fca52f9fd6d630ee310cd29",
+  "source_articles": [
+    "10.1785/0220190299",
+    "10.1093/gji/ggaf427"
+  ],
+  "source_processing": "Wang and Burgmann2020 pp2-3: Sentinel-1 interferograms flattened by polynomial fit to radar pixels farther than80km from mainshock epicenter; GNSS comparison follows. No GNSS datum fit described for these Sentinel-1 products. GNSS-tied CSK products are not used.",
+  "processing_reference": "https://seismo.berkeley.edu/~burgmann/RESEARCH/Ridgecrest/Wang_SRL2020.pdf",
+  "temporal_support": "ASC64 2019-07-04/2019-07-10;DES71 2019-07-04/2019-07-16. GNSS foreshock+mainshock offsets summed. Radar includes unequal early postseismic intervals.",
+  "geometry": "Quadratic2Dfit to original source look vectors, evaluated at sampled pixels and normalized. Geometry-only fit uses no displacements. Holdout validation every5thsource row.",
+  "geometry_audits": {
+    "a": {
+      "heldout_rms_vector_error": 0.00019220130096039555,
+      "heldout_max_vector_error": 0.0009397519762112982,
+      "polynomial_coefficients": [
+        [
+          -0.6366082857382125,
+          -0.11240313276754281,
+          0.7629469043542433
+        ],
+        [
+          -0.07652059110143472,
+          -0.006170378228138844,
+          -0.06450360929079044
+        ],
+        [
+          -0.013576364696702576,
+          -0.0007884128968688159,
+          -0.011289549406194874
+        ],
+        [
+          0.007097721512315026,
+          0.0020864436576167756,
+          -8.873995041175206e-05
+        ],
+        [
+          0.003641577735179456,
+          0.0011648313270810088,
+          0.0010309897965261224
+        ],
+        [
+          0.000228950102223258,
+          9.088239369570313e-05,
+          -7.059527386394271e-05
+        ]
+      ],
+      "source_lonlat_bbox": [
+        [
+          -118.4303,
+          35.1621
+        ],
+        [
+          -116.38,
+          36.943
+        ]
+      ],
+      "source_normalization_max_error": 7.332731155273997e-05,
+      "eligible_stations_outside_source_geometry_bbox": 12,
+      "eligible_station_count": 39
+    },
+    "d": {
+      "heldout_rms_vector_error": 0.0002028632735023744,
+      "heldout_max_vector_error": 0.0019958182173838,
+      "polynomial_coefficients": [
+        [
+          0.6345221491934908,
+          -0.11225709914549345,
+          0.7647353612197328
+        ],
+        [
+          -0.07759130476051748,
+          0.0064125529816237235,
+          0.06503792594684593
+        ],
+        [
+          0.013588687983850599,
+          -0.0008019806624945699,
+          -0.011346047385004887
+        ],
+        [
+          -0.007962034229693556,
+          0.0023019328728584574,
+          -0.0003860834540044409
+        ],
+        [
+          0.00343739179900119,
+          -0.0011050912067216685,
+          -0.0004960488602237795
+        ],
+        [
+          -4.566961059761733e-05,
+          6.243381265108404e-05,
+          4.922132663381303e-05
+        ]
+      ],
+      "source_lonlat_bbox": [
+        [
+          -118.4254,
+          35.1609
+        ],
+        [
+          -116.2686,
+          36.8703
+        ]
+      ],
+      "source_normalization_max_error": 8.279842778990965e-05,
+      "eligible_stations_outside_source_geometry_bbox": 12,
+      "eligible_station_count": 39
+    }
+  },
+  "map_sampling": {
+    "a": {
+      "n_points": 14022,
+      "grid_stride_pixels": 21,
+      "n_station_neighbor_pixels": 150,
+      "approximate_grid_spacing_km": [
+        1.8961724174915402,
+        1.8923261758665504
+      ],
+      "selection": "finite original raster pixels on uniform grid plus original pixels used to sample station locations; no GNSS displacements used"
+    },
+    "d": {
+      "n_points": 14173,
+      "grid_stride_pixels": 21,
+      "n_station_neighbor_pixels": 131,
+      "approximate_grid_spacing_km": [
+        1.8944242560981506,
+        1.8920395683394204
+      ],
+      "selection": "finite original raster pixels on uniform grid plus original pixels used to sample station locations; no GNSS displacements used"
+    }
+  },
+  "license": "CC BY4.0 for both source datasets",
+  "raw_sha256": {
+    "GPS_Foreshock.lldet": "5b1ee9ff44a78005ff0d52452a12068b40d4a3b56d6c08b8709ea836a1afd12e",
+    "sar_d_downsample.txt": "621b48cde9b89b9df1c8565258acc4d825cfea85b47b167d1a9ef1d98fdea3f2",
+    "sar_a.grd": "7c778bc5dc1eafc1e1477e8d75168a5d2377f809e33401bd1e352948a04120ab",
+    "sar_a_downsample.txt": "406f325145991e64c5172752c8a82a3f5aa71b4e33ad6d36aa52dcb83755583e",
+    "LICENSE.source.txt": "e070c372425ba1b6b56443dfb783c7081206909701dd4fecb1492279cddea1e5",
+    "GPS_Mainshock.lldet": "2352f23a0d3df790e3aff2283f7f7cac43720d7378068a2ad01e716c4b40ad4a",
+    "sar_d.grd": "ce4da13206309c64059ab56ce13e90fa9fcce2b7ca6d79cfdde885f59d454a0b"
+  }
+}
